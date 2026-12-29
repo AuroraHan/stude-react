@@ -1,12 +1,12 @@
-import './App.css'
+import "./App.css";
+import Demo from "./components/Demo";
 
 function App() {
-
   return (
     <>
-      <div>9999</div>
+      <Demo></Demo>
     </>
-  )
+  );
 }
 
-export default App
+export default App;
