@@ -1,12 +1,9 @@
 import "./App.css";
-import Demo from "./components/Demo";
+import { RouterProvider } from "react-router-dom";
+import routerConfig from "./router";
 
 function App() {
-  return (
-    <>
-      <Demo></Demo>
-    </>
-  );
+  return <RouterProvider router={routerConfig}></RouterProvider>;
 }
 
 export default App;
